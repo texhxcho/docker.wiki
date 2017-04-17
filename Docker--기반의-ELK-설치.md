@@ -12,8 +12,8 @@ https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac
 boot2docker up
 boot2docker ssh
 docker pull sebp/elk
-docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -e "http.host=0.0.0.0" -e "transport.host=127.0.0.1" -it --name elk sebp/elk
-#docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -it --name elk sebp/elk
+docker run -p 5601:5601 -p 9200:9200 -p 5044:5044 -e "http.host=0.0.0.0" -e "transport.host=127.0.0.1" -it --name elk sebp/elk
+#docker run -p 5601:5601 -p 9200:9200 -p 5044:5044 -it --name elk sebp/elk
 docker exec -it elk /bin/bash
 ~~~
 
