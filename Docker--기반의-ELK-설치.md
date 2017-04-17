@@ -42,7 +42,7 @@ apt-get update
 apt-get install logstash-forwarder
 ~~~
 
-# nginx 설정 파일 수정
+# logstash forwarder 설정 파일 수정
 ~~~
 vi /etc/logstash-forwarder.conf
 ~~~
