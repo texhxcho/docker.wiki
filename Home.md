@@ -1,4 +1,4 @@
-Docker 기반에 ELK 설치
+Docker 기반에 ELK 설치 - 실패
 
 # Docker 설치
 https://github.com/boot2docker/osx-installer/releases
