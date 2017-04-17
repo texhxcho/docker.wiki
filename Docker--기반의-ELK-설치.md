@@ -49,7 +49,16 @@ docker ps -a
 # logstash forwarder 설정 파일 수정
 ~~~
 vim /etc/logstash-forwarder.conf
-/var/log/nginx/access.log
+"network": {
+   "servers": [ "172.17.0.18:5044" ]
+},
+"files": [
+    {
+      "paths": [
+        "/var/log/nginx/access.log"
+      ]
+    }
+]
 ~~~
 
 # Kibana 접속하여 확인
