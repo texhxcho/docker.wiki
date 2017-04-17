@@ -18,6 +18,7 @@ docker run -it ubuntu
 ~~~
 apt-get update
 apt-get install docker.io
+service docker start
 ~~~
 
 # ELK 검색/다운로드/실행
