@@ -41,10 +41,14 @@ echo "deb http://packages.elastic.co/logstashforwarder/debian stable main" | tee
 apt-get update
 apt-get install logstash-forwarder
 ~~~
+# Docker 상태 확인
+~~~
+docker ps -a
+~~~
 
 # logstash forwarder 설정 파일 수정
 ~~~
-vi /etc/logstash-forwarder.conf
+vim /etc/logstash-forwarder.conf
 /var/log/nginx/access.log
 ~~~
 
