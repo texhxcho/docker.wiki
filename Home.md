@@ -14,7 +14,7 @@ docker pull ubuntu
 docker run -it ubuntu  
 ~~~
 
-# Ubuntu 실행상태에서 docker 를 다시 설치한다.
+# -- Ubuntu 실행상태에서 docker 를 다시 설치한다. --
 ~~~
 apt-get update
 apt-get install docker.io
@@ -25,3 +25,4 @@ service docker start
 ~~~
 docker pull senorllama/elk
 ~~~
+
