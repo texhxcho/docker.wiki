@@ -45,6 +45,7 @@ apt-get install logstash-forwarder
 # logstash forwarder 설정 파일 수정
 ~~~
 vi /etc/logstash-forwarder.conf
+/var/log/nginx/access.log
 ~~~
 
 # Kibana 접속하여 확인
