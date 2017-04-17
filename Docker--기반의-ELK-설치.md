@@ -24,7 +24,8 @@ docker stop elk
 docker rm elk
 ~~~
 
-# 네트웍 인터페이스 오류 발생시 다음과 같이 실행(https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html#docker-cli-run-prod-mode)
+# 네트웍 인터페이스 오류 발생시 다음과 같이 실행
+- https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html#docker-cli-run-prod-mode
 ~~~
 Failed to find a usable hardware address from the network interfaces
 sudo sysctl -w vm.max_map_count=262144
@@ -42,6 +43,7 @@ apt-get install logstash-forwarder
 ~~~
 
 # Kibana 접속하여 확인
+- 내 경우 vboxnet3 가 Host 에서 접속할 IP 였음
 ~~~
 http://192.168.59.103:5601/
 ~~~
