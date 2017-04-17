@@ -42,4 +42,11 @@ AH00558: apache2: Could not reliably determine the server's fully qualified doma
 ~~~
 
 # 그래서 ubuntu 설치한데다 다음 https://okky.kr/article/328309 참조하여 설치 ㅋ
-
+~~~
+apt-get update
+apt-get install curl -y
+apt-get install tar -y
+mkdir download
+cd download
+curl -O https://download.elastic.co/elasticsearch/elasticsearch/elasticsearch-2.3.3.tar.gz
+~~~
