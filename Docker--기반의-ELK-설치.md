@@ -12,7 +12,8 @@ https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac
 boot2docker up
 boot2docker ssh
 docker pull sebp/elk
-#docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -e "http.host=0.0.0.0" -e "transport.host=127.0.0.1" -it --name docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -it --name elk sebp/elk
+docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -e "http.host=0.0.0.0" -e "transport.host=127.0.0.1" -it --name elk sebp/elk
+#docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -it --name elk sebp/elk
 docker exec -it elk /bin/bash
 ~~~
 
@@ -27,6 +28,22 @@ docker rm elk
 ~~~
 Failed to find a usable hardware address from the network interfaces
 sudo sysctl -w vm.max_map_count=262144
+~~~
+
+# ELK 로 nginx 로그 분석하기
+~~~
+boot2docker ssh
+docker run -p 80:80 -it --link elk:elk --name nginx ubuntu
+apt-get update
+apt-get install nginx
+echo "deb http://packages.elastic.co/logstashforwarder/debian stable main" | tee -a /etc/apt/sources.list
+apt-get update
+apt-get install logstash-forwarder
+~~~
+
+# Kibana 접속하여 확인
+~~~
+http://192.168.59.103:5601/
 ~~~
 
 
