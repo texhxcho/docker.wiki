@@ -2,12 +2,17 @@
 
 sebp/elk에는ubuntu 14.04와 ELK 최신 버전이 적용됨
 
+# Docker 설치
+~~~
+https://docs.docker.com/docker-for-mac/install/#download-docker-for-mac
+~~~
 
 # Docker 실행 및 elk 설치
 ~~~
-boot2docker 실행
+boot2docker up
+boot2docker ssh
 docker pull sebp/elk
-docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -e "http.host=0.0.0.0" -e "transport.host=127.0.0.1" -it --name elk sebp/elk
+#docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -e "http.host=0.0.0.0" -e "transport.host=127.0.0.1" -it --name docker run -p 5601:5601 -p 9200:9200 -p 5000:5000 -it --name elk sebp/elk
 docker exec -it elk /bin/bash
 ~~~
 
@@ -17,5 +22,12 @@ docker stats
 docker stop elk
 docker rm elk
 ~~~
+
+# 네트웍 인터페이스 오류 발생시 다음과 같이 실행(https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html#docker-cli-run-prod-mode)
+~~~
+Failed to find a usable hardware address from the network interfaces
+sudo sysctl -w vm.max_map_count=262144
+~~~
+
 
 * 참조 : http://blog.naver.com/PostView.nhn?blogId=tmondev&logNo=220523961787
