@@ -26,3 +26,18 @@ service docker start
 docker pull senorllama/elk
 ~~~
 
+# 다음 에러 발생하며 되지 않음 ㅜㅜ
+~~~
+bash-3.2$ docker run -it senorllama/elk
+Starting Elasticsearch
+ * Starting Elasticsearch Server                                                                                                  sysctl: setting key "vm.max_map_count": Read-only file system
+                                                                                                                           [ OK ]
+Starting syslog
+ * Starting enhanced syslogd rsyslogd                                                                                      [ OK ] 
+Starting Logstash
+logstash started.
+Starting Kibana
+Kibana started with pid 109
+AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.17.0.8. Set the 'ServerName' directive globally to suppress this message
+~~~
+
