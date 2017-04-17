@@ -41,3 +41,5 @@ Kibana started with pid 109
 AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 172.17.0.8. Set the 'ServerName' directive globally to suppress this message
 ~~~
 
+# 그래서 ubuntu 설치한데다 다음 https://okky.kr/article/328309 참조하여 설치 ㅋ
+
