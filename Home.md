@@ -7,6 +7,7 @@ boot2docker
 
 # Ubuntu 를 설치/실행한다.
 ~~~
+docker images
 docker search elk
 // docker pull senorllama/elk
 docker pull ubuntu
