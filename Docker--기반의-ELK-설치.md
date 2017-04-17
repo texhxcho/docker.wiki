@@ -42,6 +42,11 @@ apt-get update
 apt-get install logstash-forwarder
 ~~~
 
+# nginx 설정 파일 수정
+~~~
+vi /etc/logstash-forwarder.conf
+~~~
+
 # Kibana 접속하여 확인
 - 내 경우 vboxnet3 가 Host 에서 접속할 IP 였음
 ~~~
